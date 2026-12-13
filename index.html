@@ -1,74 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parker Jun, portfolio</title>
-<meta name="description" content="Portfolio of Parker Jun: painting, drawing, sculpture, and digital design.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<title>Parker Jun · Work</title>
+<meta name="description" content="Portfolio of Parker Jun: painting, drawing, cardboard sculpture, and digital design.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="wrap top">
-  <a class="name" href="index.html">Parker Jun</a>
-  <nav><a href="index.html" class="on">Work</a><a href="process.html">Process</a><a href="about.html">About</a></nav>
-</header>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">Parker Jun<span>.</span></a>
+    <nav><a href="index.html" class="on">Work</a><a href="process.html">Process</a><a href="about.html">About</a><a href="resume.html">Resume</a><a href="mailto:0226parkerjun@gmail.com">Contact</a></nav>
+  </header>
 
-<main class="wrap">
   <section class="hero">
-    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
-    <div class="in">
-      <div>
-        <h1>Hi, I’m Parker.<small>I paint, draw, build, and design.</small></h1>
-        <p>Most of my work starts from something ordinary close at hand: a backyard pool, a pile of snack bags, the fog on a window.</p>
-        <div class="meta">Half Hollow Hills High School West, class of 2027 · Dix Hills, New York</div>
+    <div>
+      <h1>Still lifes, cardboard animals, and <i>the ordinary things</i> that end up in my pictures.</h1>
+      <div class="sub">
+        <p>I am Parker Jun, a senior at Half Hollow Hills High School West on Long Island. I paint, draw, build with cardboard, and design on screen. Seventeen works from 2025 and 2026 are below, in the order I would hang them.</p>
+        <div class="facts"><b>Class of 2027</b> · Dix Hills, New York<br><b>Media</b> · acrylic, charcoal, pastel, cardboard, collage, digital<br><b>Applying to</b> · BFA and BA programs in studio art</div>
       </div>
-      <figure class="hero-img"><img src="images/works/11.jpg" alt="Colorful Fish, cardboard sculpture covered in snack packaging"><figcaption><b>Colorful Fish</b>, cardboard and found snack packaging, 2026</figcaption></figure>
+    </div>
+    <div class="wall">
+      <a class="w1" href="#01"><img src="images/thumbs/11.jpg" alt="Colorful Fish"><span>01 Colorful Fish</span></a>
+      <a class="w2" href="#03"><img src="images/thumbs/12.jpg" alt="Swimming"><span>03 Swimming</span></a>
+      <a class="w3" href="#11"><img src="images/thumbs/15.jpg" alt="Pixel Self-Portrait"><span>11 Pixel Self-Portrait</span></a>
+      <a class="w4" href="#04"><img src="images/thumbs/04.jpg" alt="Constructed Thoughts"><span>04 Constructed Thoughts</span></a>
+    </div>
+  </section>
+  <div class="mediabar"><span><i style="background:var(--c-paint)"></i><b>Painting</b> 3</span><span><i style="background:var(--c-draw)"></i><b>Drawing</b> 4</span><span><i style="background:var(--c-sculpt)"></i><b>Sculpture</b> 2</span><span><i style="background:var(--c-collage)"></i><b>Collage</b> 1</span><span><i style="background:var(--c-digital)"></i><b>Digital</b> 7</span><span class="right"><span class="toggle"><button class="on" data-v="list">Catalog</button><button data-v="grid">Grid</button></span></span></div>
+  <section class="catalog">
+    <aside class="index">
+      <h2>Works</h2>
+      <ol>
+        <li data-n="01"><span class="n">01</span><i style="background:var(--c-sculpt)"></i><a href="#01">Colorful Fish</a></li>
+        <li data-n="02"><span class="n">02</span><i style="background:var(--c-paint)"></i><a href="#02">Fragments of Childhood</a></li>
+        <li data-n="03"><span class="n">03</span><i style="background:var(--c-paint)"></i><a href="#03">Swimming</a></li>
+        <li data-n="04"><span class="n">04</span><i style="background:var(--c-sculpt)"></i><a href="#04">Constructed Thoughts</a></li>
+        <li data-n="05"><span class="n">05</span><i style="background:var(--c-draw)"></i><a href="#05">Self-Portrait</a></li>
+        <li data-n="06"><span class="n">06</span><i style="background:var(--c-draw)"></i><a href="#06">A Moment in Stillness</a></li>
+        <li data-n="07"><span class="n">07</span><i style="background:var(--c-collage)"></i><a href="#07">Building</a></li>
+        <li data-n="08"><span class="n">08</span><i style="background:var(--c-paint)"></i><a href="#08">Window on a Rainy Day</a></li>
+        <li data-n="09"><span class="n">09</span><i style="background:var(--c-draw)"></i><a href="#09">Stages of Simplicity</a></li>
+        <li data-n="10"><span class="n">10</span><i style="background:var(--c-draw)"></i><a href="#10">Shadows of the Ordinary</a></li>
+        <li data-n="11"><span class="n">11</span><i style="background:var(--c-digital)"></i><a href="#11">Pixel Self-Portrait</a></li>
+        <li data-n="12"><span class="n">12</span><i style="background:var(--c-digital)"></i><a href="#12">A Gamer’s Universe</a></li>
+        <li data-n="13"><span class="n">13</span><i style="background:var(--c-digital)"></i><a href="#13">Chamomile Tea Packaging</a></li>
+        <li data-n="14"><span class="n">14</span><i style="background:var(--c-digital)"></i><a href="#14">Why Do I: Character Design</a></li>
+        <li data-n="15"><span class="n">15</span><i style="background:var(--c-digital)"></i><a href="#15">A World in a Bowl</a></li>
+        <li data-n="16"><span class="n">16</span><i style="background:var(--c-digital)"></i><a href="#16">Late Night Screen</a></li>
+        <li data-n="17"><span class="n">17</span><i style="background:var(--c-digital)"></i><a href="#17">Cards for CDHW</a></li>
+      </ol>
+      <div class="key">Click a title to jump to the piece. Click any image to open it full size.</div>
+    </aside>
+    <div class="list" id="list">
+      <article class="piece" id="01">
+        <img src="images/works/11.jpg" alt="Colorful Fish" loading="lazy" data-i="0">
+        <div class="cap"><div class="n">01</div><div><h3>Colorful Fish<span class="tag sculpt">Sculpture</span></h3><div class="m">Cardboard and found snack packaging, 24 × 23 × 23.9 in, 2026</div><a class="full" href="#" data-i="0">View larger</a></div><p>A cardboard sculpture of a bluefin tuna, one of the ocean’s apex predators, which eats a huge range of creatures without stopping. I covered the sculpture with every snack bag I emptied during my studio hours, so the tuna’s appetite mirrors my own snacking habit.</p></div>
+      </article>
+      <article class="piece" id="02">
+        <img src="images/works/01.jpg" alt="Fragments of Childhood" loading="lazy" data-i="1">
+        <div class="cap"><div class="n">02</div><div><h3>Fragments of Childhood<span class="tag paint">Painting</span></h3><div class="m">Acrylic on canvas, 20.6 × 16.6 in, 2025</div><a class="full" href="#" data-i="1">View larger</a></div><p>A still life of objects that remind me of my childhood play. I arranged them to show dynamic differences in height and a spread of textures across the composition.</p></div>
+      </article>
+      <article class="piece" id="03">
+        <img src="images/works/12.jpg" alt="Swimming" loading="lazy" data-i="2">
+        <div class="cap"><div class="n">03</div><div><h3>Swimming<span class="tag paint">Painting</span></h3><div class="m">Acrylic on paper, 13.9 × 10.9 in, 2025</div><a class="full" href="#" data-i="2">View larger</a></div><p>A painting of a pure moment of summer joy in my backyard pool. I focused on the movement and reflections of the water’s surface.</p></div>
+      </article>
+      <article class="piece" id="04">
+        <img src="images/works/04.jpg" alt="Constructed Thoughts" loading="lazy" data-i="3">
+        <div class="cap"><div class="n">04</div><div><h3>Constructed Thoughts<span class="tag sculpt">Sculpture</span></h3><div class="m">Cardboard, 11 × 8.5 × 6 in, 2025</div><a class="full" href="#" data-i="3">View larger</a></div><p>A cardboard sculpture of a head opening at the top, representing how I build my thoughts piece by piece.</p></div>
+      </article>
+      <article class="piece" id="05">
+        <img src="images/works/06.jpg" alt="Self-Portrait" loading="lazy" data-i="4">
+        <div class="cap"><div class="n">05</div><div><h3>Self-Portrait<span class="tag draw">Drawing</span></h3><div class="m">Pencil on paper, 12.2 × 16 in, 2025</div><a class="full" href="#" data-i="4">View larger</a></div><p>A self-portrait drawn in pencil, built up through layered shading.</p></div>
+      </article>
+      <article class="piece" id="06">
+        <img src="images/works/05.jpg" alt="A Moment in Stillness" loading="lazy" data-i="5">
+        <div class="cap"><div class="n">06</div><div><h3>A Moment in Stillness<span class="tag draw">Drawing</span></h3><div class="m">Charcoal on paper, 20.5 × 11.5 in, 2025</div><a class="full" href="#" data-i="5">View larger</a></div><p>An observational charcoal still life built around silverware and reflective metal.</p></div>
+      </article>
+      <article class="piece" id="07">
+        <img src="images/works/10.jpg" alt="Building" loading="lazy" data-i="6">
+        <div class="cap"><div class="n">07</div><div><h3>Building<span class="tag collage">Collage</span></h3><div class="m">Paper collage, 11 × 16 in, 2026</div><a class="full" href="#" data-i="6">View larger</a></div><p>I recreated a city building by layering papers of different colors and textures. The overlapping layers reflect the varied surfaces of the facade and create a sense of depth.</p></div>
+      </article>
+      <article class="piece" id="08">
+        <img src="images/works/03.jpg" alt="Window on a Rainy Day" loading="lazy" data-i="7">
+        <div class="cap"><div class="n">08</div><div><h3>Window on a Rainy Day<span class="tag paint">Painting</span></h3><div class="m">Acrylic on paper, 12 × 7.5 in, 2025</div><a class="full" href="#" data-i="7">View larger</a></div><p>A painting of the doodles I draw in the condensation on windows, something I have done since I was little whenever rain kept me inside.</p></div>
+      </article>
+      <article class="piece" id="09">
+        <img src="images/works/07.jpg" alt="Stages of Simplicity" loading="lazy" data-i="8">
+        <div class="cap"><div class="n">09</div><div><h3>Stages of Simplicity<span class="tag draw">Drawing</span></h3><div class="m">Soft pastel on black paper, 22 × 10.3 in, 2025</div><a class="full" href="#" data-i="8">View larger</a></div><p>A series of pastel drawings showing stages in the simplification of a pear, from full rendering to flattened shape.</p></div>
+      </article>
+      <article class="piece" id="10">
+        <img src="images/works/02.jpg" alt="Shadows of the Ordinary" loading="lazy" data-i="9">
+        <div class="cap"><div class="n">10</div><div><h3>Shadows of the Ordinary<span class="tag draw">Drawing</span></h3><div class="m">Charcoal on paper, 14.7 × 10.9 in, 2025</div><a class="full" href="#" data-i="9">View larger</a></div><p>A charcoal still life focused on the organic shapes and the flow between everyday objects.</p></div>
+      </article>
+      <article class="piece" id="11">
+        <img src="images/works/15.jpg" alt="Pixel Self-Portrait" loading="lazy" data-i="10">
+        <div class="cap"><div class="n">11</div><div><h3>Pixel Self-Portrait<span class="tag digital">Digital</span></h3><div class="m">Digital, 2026</div><a class="full" href="#" data-i="10">View larger</a></div><p>I transformed my profile photograph into a pixel-style self-portrait, working Tetris blocks and Pong graphics into my clothing, hair, and surroundings.</p></div>
+      </article>
+      <article class="piece" id="12">
+        <img src="images/works/14.jpg" alt="A Gamer’s Universe" loading="lazy" data-i="11">
+        <div class="cap"><div class="n">12</div><div><h3>A Gamer’s Universe<span class="tag digital">Digital</span></h3><div class="m">Digital (Photoshop), 2026</div><a class="full" href="#" data-i="11">View larger</a></div><p>A surreal self-portrait in which gaming devices merge into my head against a cosmic background.</p></div>
+      </article>
+      <article class="piece" id="13">
+        <img src="images/works/13.jpg" alt="Chamomile Tea Packaging" loading="lazy" data-i="12">
+        <div class="cap"><div class="n">13</div><div><h3>Chamomile Tea Packaging<span class="tag digital">Digital</span></h3><div class="m">Packaging design, printed and assembled, 2026</div><a class="full" href="#" data-i="12">View larger</a></div><p>I designed chamomile tea packaging with a green palette, leaf patterns, and illustrated tea blends, then printed and assembled the box.</p></div>
+      </article>
+      <article class="piece" id="14">
+        <img src="images/works/16.jpg" alt="Why Do I: Character Design" loading="lazy" data-i="13">
+        <div class="cap"><div class="n">14</div><div><h3>Why Do I: Character Design<span class="tag digital">Digital</span></h3><div class="m">Digital illustration, 2026</div><a class="full" href="#" data-i="13">View larger</a></div><p>The main character for my planned book series, Why Do I, shown in front and side views alongside a breakdown of the character’s components.</p></div>
+      </article>
+      <article class="piece" id="15">
+        <img src="images/works/17.jpg" alt="A World in a Bowl" loading="lazy" data-i="14">
+        <div class="cap"><div class="n">15</div><div><h3>A World in a Bowl<span class="tag digital">Digital</span></h3><div class="m">Digital illustration, 2026</div><a class="full" href="#" data-i="14">View larger</a></div><p>An okapi inside a fishbowl, with the water replaced by soil, rocks, and plants to create a miniature landscape.</p></div>
+      </article>
+      <article class="piece" id="16">
+        <img src="images/works/19.jpg" alt="Late Night Screen" loading="lazy" data-i="15">
+        <div class="cap"><div class="n">16</div><div><h3>Late Night Screen<span class="tag digital">Digital</span></h3><div class="m">Digital illustration (low-poly), 2026</div><a class="full" href="#" data-i="15">View larger</a></div><p>A low-poly illustration of a figure hunched over a laptop, built from flat triangular planes so the glow of the screen reads as the only light source.</p></div>
+      </article>
+      <article class="piece" id="17">
+        <img src="images/works/21.jpg" alt="Cards for CDHW" loading="lazy" data-i="16">
+        <div class="cap"><div class="n">17</div><div><h3>Cards for CDHW<span class="tag digital">Digital</span></h3><div class="m">Stationery and card design, printed, 2026</div><a class="full" href="#" data-i="16">View larger</a></div><p>Three designs for Clothing Donations to Help Kids in the World: two cards packed with new-clothing deliveries to pediatric patients, one for younger children and one for older children, and a letterhead for the program’s letters to partner hospitals and donors.</p></div>
+      </article>
     </div>
   </section>
 
-  <div class="sh"><h2><span>Work</span></h2><div class="legend"><span class="pill p-paint">Painting</span><span class="pill p-draw">Drawing</span><span class="pill p-sculpt">Sculpture</span><span class="pill p-collage">Collage</span><span class="pill p-digital">Digital</span></div></div>
-  <section class="grid">
-    <button class="card" data-i="0"><div class="ph" style="background:var(--sky)"><img src="images/thumbs/01.jpg" alt="Fragments of Childhood" loading="lazy"></div><div class="cap"><b>Fragments of Childhood</b><span class="pill p-paint">Painting</span></div></button>
-    <button class="card" data-i="1"><div class="ph" style="background:var(--butter)"><img src="images/thumbs/11.jpg" alt="Colorful Fish" loading="lazy"></div><div class="cap"><b>Colorful Fish</b><span class="pill p-sculpt">Sculpture</span></div></button>
-    <button class="card" data-i="2"><div class="ph" style="background:var(--butter)"><img src="images/thumbs/04.jpg" alt="Constructed Thoughts" loading="lazy"></div><div class="cap"><b>Constructed Thoughts</b><span class="pill p-sculpt">Sculpture</span></div></button>
-    <button class="card" data-i="3"><div class="ph" style="background:var(--sky)"><img src="images/thumbs/12.jpg" alt="Swimming" loading="lazy"></div><div class="cap"><b>Swimming</b><span class="pill p-paint">Painting</span></div></button>
-    <button class="card" data-i="4"><div class="ph" style="background:var(--lav)"><img src="images/thumbs/06.jpg" alt="Self-Portrait" loading="lazy"></div><div class="cap"><b>Self-Portrait</b><span class="pill p-draw">Drawing</span></div></button>
-    <button class="card" data-i="5"><div class="ph" style="background:var(--peach)"><img src="images/thumbs/10.jpg" alt="Building" loading="lazy"></div><div class="cap"><b>Building</b><span class="pill p-collage">Collage</span></div></button>
-    <button class="card" data-i="6"><div class="ph" style="background:var(--lav)"><img src="images/thumbs/05.jpg" alt="A Moment in Stillness" loading="lazy"></div><div class="cap"><b>A Moment in Stillness</b><span class="pill p-draw">Drawing</span></div></button>
-    <button class="card" data-i="7"><div class="ph" style="background:var(--sky)"><img src="images/thumbs/03.jpg" alt="Window on a Rainy Day" loading="lazy"></div><div class="cap"><b>Window on a Rainy Day</b><span class="pill p-paint">Painting</span></div></button>
-    <button class="card" data-i="8"><div class="ph" style="background:var(--lav)"><img src="images/thumbs/07.jpg" alt="Stages of Simplicity" loading="lazy"></div><div class="cap"><b>Stages of Simplicity</b><span class="pill p-draw">Drawing</span></div></button>
-    <button class="card" data-i="9"><div class="ph" style="background:var(--lav)"><img src="images/thumbs/02.jpg" alt="Shadows of the Ordinary" loading="lazy"></div><div class="cap"><b>Shadows of the Ordinary</b><span class="pill p-draw">Drawing</span></div></button>
-    <button class="card" data-i="10"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/15.jpg" alt="Pixel Self-Portrait" loading="lazy"></div><div class="cap"><b>Pixel Self-Portrait</b><span class="pill p-digital">Digital</span></div></button>
-    <button class="card" data-i="11"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/14.jpg" alt="A Gamer’s Universe" loading="lazy"></div><div class="cap"><b>A Gamer’s Universe</b><span class="pill p-digital">Digital</span></div></button>
-    <button class="card" data-i="12"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/13.jpg" alt="Chamomile Tea Packaging" loading="lazy"></div><div class="cap"><b>Chamomile Tea Packaging</b><span class="pill p-digital">Digital</span></div></button>
-    <button class="card" data-i="13"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/16.jpg" alt="Why Do I: Character Design" loading="lazy"></div><div class="cap"><b>Why Do I: Character Design</b><span class="pill p-digital">Digital</span></div></button>
-    <button class="card" data-i="14"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/17.jpg" alt="A World in a Bowl" loading="lazy"></div><div class="cap"><b>A World in a Bowl</b><span class="pill p-digital">Digital</span></div></button>
-    <button class="card" data-i="15"><div class="ph" style="background:var(--mint)"><img src="images/thumbs/19.jpg" alt="Late Night Screen" loading="lazy"></div><div class="cap"><b>Late Night Screen</b><span class="pill p-digital">Digital</span></div></button>
-  </section>
-</main>
-
-<div class="viewer" id="v" aria-hidden="true" role="dialog" aria-label="Artwork viewer">
-  <div class="v-top"><div class="count" id="vCount"></div><button id="vClose">Close</button></div>
-  <div class="v-body">
-    <div class="v-img"><img id="vImg" src="" alt=""></div>
-    <div class="v-info"><h3 id="vTitle"></h3><span class="pill" id="vTag"></span><p class="spec" id="vSpec"></p><p id="vDesc"></p>
-      <div class="v-nav"><button id="vPrev">Previous</button><button id="vNext">Next</button></div></div>
-  </div>
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="close" id="lbClose">Close ✕</button>
+  <div class="inner"><img id="lbImg" src="" alt=""><aside class="side"><div class="n" id="lbN"></div><h3 id="lbT"></h3><div class="m" id="lbM"></div><p id="lbP"></p><div class="ctrl"><button id="lbPrev">← Previous</button><button id="lbNext">Next →</button></div></aside></div>
+</div>
+<section class="bigfoot"><div class="name">Parker Jun<i>.</i></div><div class="links"><a href="mailto:0226parkerjun@gmail.com">0226parkerjun@gmail.com</a><br><a href="Parker_Jun_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a><br>Dix Hills, New York</div></section>
+  <footer><span>© Parker Jun. All images are the artist’s own work.</span><span>0226parkerjun@gmail.com · Dix Hills, New York</span></footer>
 </div>
 <script>
-const W=[{"src": "images/works/01.jpg", "title": "Fragments of Childhood", "spec": "Acrylic on canvas, 20.6 × 16.6 in, 2025", "desc": "A still life of objects that remind me of my childhood play. I arranged them to show dynamic differences in height and a spread of textures across the composition.", "cat": "paint", "catl": "Painting"}, {"src": "images/works/11.jpg", "title": "Colorful Fish", "spec": "Cardboard and found snack packaging, 24 × 23 × 23.9 in, 2026", "desc": "A cardboard sculpture of a bluefin tuna, one of the ocean’s apex predators, which eats a huge range of creatures without stopping. I covered the sculpture with every snack bag I emptied during my studio hours, so the tuna’s appetite mirrors my own snacking habit.", "cat": "sculpt", "catl": "Sculpture"}, {"src": "images/works/04.jpg", "title": "Constructed Thoughts", "spec": "Cardboard, 11 × 8.5 × 6 in, 2025", "desc": "A cardboard sculpture of a head opening at the top, representing how I build my thoughts piece by piece.", "cat": "sculpt", "catl": "Sculpture"}, {"src": "images/works/12.jpg", "title": "Swimming", "spec": "Acrylic on paper, 13.9 × 10.9 in, 2025", "desc": "A painting of a pure moment of summer joy in my backyard pool. I focused on the movement and reflections of the water’s surface.", "cat": "paint", "catl": "Painting"}, {"src": "images/works/06.jpg", "title": "Self-Portrait", "spec": "Pencil on paper, 12.2 × 16 in, 2025", "desc": "A self-portrait drawn in pencil, built up through layered shading.", "cat": "draw", "catl": "Drawing"}, {"src": "images/works/10.jpg", "title": "Building", "spec": "Paper collage, 11 × 16 in, 2026", "desc": "I recreated a city building by layering papers of different colors and textures. The overlapping layers reflect the varied surfaces of the facade and create a sense of depth.", "cat": "collage", "catl": "Collage"}, {"src": "images/works/05.jpg", "title": "A Moment in Stillness", "spec": "Charcoal on paper, 20.5 × 11.5 in, 2025", "desc": "An observational charcoal still life built around silverware and reflective metal.", "cat": "draw", "catl": "Drawing"}, {"src": "images/works/03.jpg", "title": "Window on a Rainy Day", "spec": "Acrylic on paper, 12 × 7.5 in, 2025", "desc": "A painting of the doodles I draw in the condensation on windows, something I have done since I was little whenever rain kept me inside.", "cat": "paint", "catl": "Painting"}, {"src": "images/works/07.jpg", "title": "Stages of Simplicity", "spec": "Soft pastel on black paper, 22 × 10.3 in, 2025", "desc": "A series of pastel drawings showing stages in the simplification of a pear, from full rendering to flattened shape.", "cat": "draw", "catl": "Drawing"}, {"src": "images/works/02.jpg", "title": "Shadows of the Ordinary", "spec": "Charcoal on paper, 14.7 × 10.9 in, 2025", "desc": "A charcoal still life focused on the organic shapes and the flow between everyday objects.", "cat": "draw", "catl": "Drawing"}, {"src": "images/works/15.jpg", "title": "Pixel Self-Portrait", "spec": "Digital, 2026", "desc": "I transformed my profile photograph into a pixel-style self-portrait, working Tetris blocks and Pong graphics into my clothing, hair, and surroundings.", "cat": "digital", "catl": "Digital"}, {"src": "images/works/14.jpg", "title": "A Gamer’s Universe", "spec": "Digital (Photoshop), 2026", "desc": "A surreal self-portrait in which gaming devices merge into my head against a cosmic background.", "cat": "digital", "catl": "Digital"}, {"src": "images/works/13.jpg", "title": "Chamomile Tea Packaging", "spec": "Packaging design, printed and assembled, 2026", "desc": "I designed chamomile tea packaging with a green palette, leaf patterns, and illustrated tea blends, then printed and assembled the box.", "cat": "digital", "catl": "Digital"}, {"src": "images/works/16.jpg", "title": "Why Do I: Character Design", "spec": "Digital illustration, 2026", "desc": "The main character for my planned book series, Why Do I, shown in front and side views alongside a breakdown of the character’s components.", "cat": "digital", "catl": "Digital"}, {"src": "images/works/17.jpg", "title": "A World in a Bowl", "spec": "Digital illustration, 2026", "desc": "An okapi inside a fishbowl, with the water replaced by soil, rocks, and plants to create a miniature landscape.", "cat": "digital", "catl": "Digital"}, {"src": "images/works/19.jpg", "title": "Late Night Screen", "spec": "Digital illustration (low-poly), 2026", "desc": "A low-poly illustration of a figure hunched over a laptop, built from flat triangular planes so the glow of the screen reads as the only light source.", "cat": "digital", "catl": "Digital"}];
-const v=document.getElementById('v'),im=document.getElementById('vImg');let cur=0,last=null;
-function show(i){cur=(i+W.length)%W.length;const w=W[cur];im.src=w.src;im.alt=w.title;
- vTitle.textContent=w.title;vTag.textContent=w.catl;vTag.className='pill p-'+w.cat;vSpec.textContent=w.spec;vDesc.textContent=w.desc;vCount.textContent=(cur+1)+' of '+W.length;
- v.classList.add('open');v.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';v.scrollTop=0;vClose.focus();}
-function close(){v.classList.remove('open');v.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
-document.querySelectorAll('.card').forEach(b=>b.addEventListener('click',()=>{last=b;show(+b.dataset.i)}));
-vClose.onclick=close;vPrev.onclick=()=>show(cur-1);vNext.onclick=()=>show(cur+1);
-document.addEventListener('keydown',e=>{if(!v.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+const WORKS=[{"n": "01", "title": "Colorful Fish", "medium": "Cardboard and found snack packaging, 24 × 23 × 23.9 in", "year": "2026", "img": "images/works/11.jpg", "thumb": "images/thumbs/11.jpg", "text": "A cardboard sculpture of a bluefin tuna, one of the ocean’s apex predators, which eats a huge range of creatures without stopping. I covered the sculpture with every snack bag I emptied during my studio hours, so the tuna’s appetite mirrors my own snacking habit.", "cat": "sculpt"}, {"n": "02", "title": "Fragments of Childhood", "medium": "Acrylic on canvas, 20.6 × 16.6 in", "year": "2025", "img": "images/works/01.jpg", "thumb": "images/thumbs/01.jpg", "text": "A still life of objects that remind me of my childhood play. I arranged them to show dynamic differences in height and a spread of textures across the composition.", "cat": "paint"}, {"n": "03", "title": "Swimming", "medium": "Acrylic on paper, 13.9 × 10.9 in", "year": "2025", "img": "images/works/12.jpg", "thumb": "images/thumbs/12.jpg", "text": "A painting of a pure moment of summer joy in my backyard pool. I focused on the movement and reflections of the water’s surface.", "cat": "paint"}, {"n": "04", "title": "Constructed Thoughts", "medium": "Cardboard, 11 × 8.5 × 6 in", "year": "2025", "img": "images/works/04.jpg", "thumb": "images/thumbs/04.jpg", "text": "A cardboard sculpture of a head opening at the top, representing how I build my thoughts piece by piece.", "cat": "sculpt"}, {"n": "05", "title": "Self-Portrait", "medium": "Pencil on paper, 12.2 × 16 in", "year": "2025", "img": "images/works/06.jpg", "thumb": "images/thumbs/06.jpg", "text": "A self-portrait drawn in pencil, built up through layered shading.", "cat": "draw"}, {"n": "06", "title": "A Moment in Stillness", "medium": "Charcoal on paper, 20.5 × 11.5 in", "year": "2025", "img": "images/works/05.jpg", "thumb": "images/thumbs/05.jpg", "text": "An observational charcoal still life built around silverware and reflective metal.", "cat": "draw"}, {"n": "07", "title": "Building", "medium": "Paper collage, 11 × 16 in", "year": "2026", "img": "images/works/10.jpg", "thumb": "images/thumbs/10.jpg", "text": "I recreated a city building by layering papers of different colors and textures. The overlapping layers reflect the varied surfaces of the facade and create a sense of depth.", "cat": "collage"}, {"n": "08", "title": "Window on a Rainy Day", "medium": "Acrylic on paper, 12 × 7.5 in", "year": "2025", "img": "images/works/03.jpg", "thumb": "images/thumbs/03.jpg", "text": "A painting of the doodles I draw in the condensation on windows, something I have done since I was little whenever rain kept me inside.", "cat": "paint"}, {"n": "09", "title": "Stages of Simplicity", "medium": "Soft pastel on black paper, 22 × 10.3 in", "year": "2025", "img": "images/works/07.jpg", "thumb": "images/thumbs/07.jpg", "text": "A series of pastel drawings showing stages in the simplification of a pear, from full rendering to flattened shape.", "cat": "draw"}, {"n": "10", "title": "Shadows of the Ordinary", "medium": "Charcoal on paper, 14.7 × 10.9 in", "year": "2025", "img": "images/works/02.jpg", "thumb": "images/thumbs/02.jpg", "text": "A charcoal still life focused on the organic shapes and the flow between everyday objects.", "cat": "draw"}, {"n": "11", "title": "Pixel Self-Portrait", "medium": "Digital", "year": "2026", "img": "images/works/15.jpg", "thumb": "images/thumbs/15.jpg", "text": "I transformed my profile photograph into a pixel-style self-portrait, working Tetris blocks and Pong graphics into my clothing, hair, and surroundings.", "cat": "digital"}, {"n": "12", "title": "A Gamer’s Universe", "medium": "Digital (Photoshop)", "year": "2026", "img": "images/works/14.jpg", "thumb": "images/thumbs/14.jpg", "text": "A surreal self-portrait in which gaming devices merge into my head against a cosmic background.", "cat": "digital"}, {"n": "13", "title": "Chamomile Tea Packaging", "medium": "Packaging design, printed and assembled", "year": "2026", "img": "images/works/13.jpg", "thumb": "images/thumbs/13.jpg", "text": "I designed chamomile tea packaging with a green palette, leaf patterns, and illustrated tea blends, then printed and assembled the box.", "cat": "digital"}, {"n": "14", "title": "Why Do I: Character Design", "medium": "Digital illustration", "year": "2026", "img": "images/works/16.jpg", "thumb": "images/thumbs/16.jpg", "text": "The main character for my planned book series, Why Do I, shown in front and side views alongside a breakdown of the character’s components.", "cat": "digital"}, {"n": "15", "title": "A World in a Bowl", "medium": "Digital illustration", "year": "2026", "img": "images/works/17.jpg", "thumb": "images/thumbs/17.jpg", "text": "An okapi inside a fishbowl, with the water replaced by soil, rocks, and plants to create a miniature landscape.", "cat": "digital"}, {"n": "16", "title": "Late Night Screen", "medium": "Digital illustration (low-poly)", "year": "2026", "img": "images/works/19.jpg", "thumb": "images/thumbs/19.jpg", "text": "A low-poly illustration of a figure hunched over a laptop, built from flat triangular planes so the glow of the screen reads as the only light source.", "cat": "digital"}, {"n": "17", "title": "Cards for CDHW", "medium": "Stationery and card design, printed", "year": "2026", "img": "images/works/21.jpg", "thumb": "images/thumbs/21.jpg", "text": "Three designs for Clothing Donations to Help Kids in the World: two cards packed with new-clothing deliveries to pediatric patients, one for younger children and one for older children, and a letterhead for the program’s letters to partner hospitals and donors.", "cat": "digital"}];
+(function(){
+  const items=[...document.querySelectorAll('.index li')], pieces=[...document.querySelectorAll('.piece')];
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){items.forEach(l=>l.classList.toggle('on',l.dataset.n===e.target.id));}});},{rootMargin:'-20% 0px -60% 0px'});
+  pieces.forEach(p=>io.observe(p));
+  const list=document.getElementById('list');
+  document.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.toggle button').forEach(x=>x.classList.remove('on'));b.classList.add('on');list.classList.toggle('grid',b.dataset.v==='grid');try{localStorage.setItem('pj-view',b.dataset.v)}catch(e){}});
+  try{if(localStorage.getItem('pj-view')==='grid'){document.querySelector('.toggle button[data-v=grid]').click();}}catch(e){}
+  const lb=document.getElementById('lb');let cur=0;
+  function open(i){cur=(i+WORKS.length)%WORKS.length;const w=WORKS[cur];lbImg.src=w.img;lbImg.alt=w.title;lbN.textContent=w.n+' / '+WORKS.length;lbT.textContent=w.title;lbM.textContent=w.medium+', '+w.year;lbP.textContent=w.text;lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lb.scrollTop=0;}
+  function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+  document.querySelectorAll('.piece img, .piece a.full').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();open(+el.dataset.i);}));
+  lbClose.onclick=close;lbPrev.onclick=()=>open(cur-1);lbNext.onclick=()=>open(cur+1);
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')open(cur+1);if(e.key==='ArrowLeft')open(cur-1);});
+})();
 </script>
-
-<footer class="wrap"><div>Parker Jun, 2026. All work shown is my own.</div><a href="mailto:0226parkerjun@gmail.com">0226parkerjun@gmail.com</a></footer>
 </body>
 </html>
